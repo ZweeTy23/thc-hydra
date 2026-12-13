@@ -1291,7 +1291,7 @@ int32_t start_http_form(int32_t s, char *ip, int32_t port, unsigned char options
         str3[0] = '/';
       }
 
-      if (strrchr(str2, ':') == NULL && (port != 80 || port != 443)) {
+      if (strrchr(str2, ':') == NULL && (port != 80 && port != 443)) {
         sprintf(str4, "%.2000s:%d", str2, port);
         strcpy(str2, str4);
       }
